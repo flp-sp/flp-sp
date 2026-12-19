@@ -8,7 +8,8 @@
 
 ## FGV
 
-- **Git e GitFlow** — [Certificate (PDF)](./git-FGV.pdf)
+- **Git e GitFlow** — [Certificate (PDF)](./git-FGV.pdf)  
+![FGV Git e GitFLow](./cover.webp)
 
 ## Hashtag Treinamentos
 
